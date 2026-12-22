@@ -16,7 +16,7 @@
     "express-rate-limit": "^8.6.2",
     "helmet": "^8.3.0",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^8.23.0",
+    "mongoose": "^9.13.6",
     "node-fetch": "^2.7.0"
   },
   "devDependencies": {
